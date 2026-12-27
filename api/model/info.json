@@ -1,0 +1,1415 @@
+{
+ "areas": {
+  "Ali Pur": {
+   "code": 0,
+   "latitude": 33.64428,
+   "longitude": 73.17324,
+   "listings": {
+    "House": 30,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 929167,
+    "Flat": 929167,
+    "Farm house": 929167
+   }
+  },
+  "Alipur Farash": {
+   "code": 1,
+   "latitude": 33.65069,
+   "longitude": 73.20293,
+   "listings": {
+    "House": 27,
+    "Flat": 0,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 1166667,
+    "Flat": 1166667,
+    "Farm house": 1166667
+   }
+  },
+  "Arsalan Town": {
+   "code": 2,
+   "latitude": 33.64249,
+   "longitude": 73.21366,
+   "listings": {
+    "House": 20,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1035417,
+    "Flat": 1035417,
+    "Farm house": 1035417
+   }
+  },
+  "B-17": {
+   "code": 3,
+   "latitude": 33.68064,
+   "longitude": 72.82219,
+   "listings": {
+    "House": 133,
+    "Flat": 153,
+    "Farm house": 2
+   },
+   "rates": {
+    "House": 1812500,
+    "Flat": 1240800,
+    "Farm house": 1356832
+   }
+  },
+  "Bahria Enclave": {
+   "code": 4,
+   "latitude": 33.69264,
+   "longitude": 73.21881,
+   "listings": {
+    "House": 227,
+    "Flat": 108,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2600000,
+    "Flat": 1462019,
+    "Farm house": 2475000
+   }
+  },
+  "Bahria Garden City": {
+   "code": 5,
+   "latitude": 33.49525,
+   "longitude": 73.12499,
+   "listings": {
+    "House": 59,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1666667,
+    "Flat": 1666667,
+    "Farm house": 1666667
+   }
+  },
+  "Bahria Town": {
+   "code": 6,
+   "latitude": 33.55084,
+   "longitude": 73.10629,
+   "listings": {
+    "House": 106,
+    "Flat": 33,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 2146429,
+    "Flat": 1625000,
+    "Farm house": 2039286
+   }
+  },
+  "Bani Gala": {
+   "code": 7,
+   "latitude": 33.71349,
+   "longitude": 73.16268,
+   "listings": {
+    "House": 296,
+    "Flat": 9,
+    "Farm house": 13
+   },
+   "rates": {
+    "House": 1500000,
+    "Flat": 1056338,
+    "Farm house": 737500
+   }
+  },
+  "Bhara kahu": {
+   "code": 8,
+   "latitude": 33.7374,
+   "longitude": 73.17916,
+   "listings": {
+    "House": 204,
+    "Flat": 7,
+    "Farm house": 7
+   },
+   "rates": {
+    "House": 1105556,
+    "Flat": 1032258,
+    "Farm house": 729167
+   }
+  },
+  "Burma Town": {
+   "code": 9,
+   "latitude": 33.64363,
+   "longitude": 73.12524,
+   "listings": {
+    "House": 51,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1120000,
+    "Flat": 1120000,
+    "Farm house": 1120000
+   }
+  },
+  "CBR Town": {
+   "code": 10,
+   "latitude": 33.55938,
+   "longitude": 73.14126,
+   "listings": {
+    "House": 146,
+    "Flat": 2,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1868750,
+    "Flat": 1859821,
+    "Farm house": 1859821
+   }
+  },
+  "Chak Shahzad": {
+   "code": 11,
+   "latitude": 33.65835,
+   "longitude": 73.14405,
+   "listings": {
+    "House": 13,
+    "Flat": 4,
+    "Farm house": 16
+   },
+   "rates": {
+    "House": 2214286,
+    "Flat": 952381,
+    "Farm house": 362500
+   }
+  },
+  "Chatha Bakhtawar": {
+   "code": 12,
+   "latitude": 33.66647,
+   "longitude": 73.15393,
+   "listings": {
+    "House": 39,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1600000,
+    "Flat": 1600000,
+    "Farm house": 1600000
+   }
+  },
+  "D-12": {
+   "code": 13,
+   "latitude": 33.70164,
+   "longitude": 72.94853,
+   "listings": {
+    "House": 141,
+    "Flat": 13,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 4166667,
+    "Flat": 1842105,
+    "Farm house": 4125000
+   }
+  },
+  "D-17": {
+   "code": 14,
+   "latitude": 33.65975,
+   "longitude": 72.86034,
+   "listings": {
+    "House": 80,
+    "Flat": 67,
+    "Farm house": 7
+   },
+   "rates": {
+    "House": 1830986,
+    "Flat": 893617,
+    "Farm house": 500000
+   }
+  },
+  "DHA Defence": {
+   "code": 15,
+   "latitude": 33.53457,
+   "longitude": 73.12597,
+   "listings": {
+    "House": 21,
+    "Flat": 3,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1834862,
+    "Flat": 1761364,
+    "Farm house": 1761364
+   }
+  },
+  "DHA Phase 1": {
+   "code": 16,
+   "latitude": 33.53624,
+   "longitude": 73.09573,
+   "listings": {
+    "House": 146,
+    "Flat": 15,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2144339,
+    "Flat": 1675000,
+    "Farm house": 2100000
+   }
+  },
+  "DHA Phase 2": {
+   "code": 17,
+   "latitude": 33.52794,
+   "longitude": 73.16139,
+   "listings": {
+    "House": 309,
+    "Flat": 294,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2375000,
+    "Flat": 1069606,
+    "Farm house": 1694915
+   }
+  },
+  "DHA Valley": {
+   "code": 18,
+   "latitude": 33.49259,
+   "longitude": 73.30134,
+   "listings": {
+    "House": 170,
+    "Flat": 0,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 750000,
+    "Flat": 750000,
+    "Farm house": 750000
+   }
+  },
+  "Diplomatic Enclave": {
+   "code": 19,
+   "latitude": 33.72887,
+   "longitude": 73.11963,
+   "listings": {
+    "House": 0,
+    "Flat": 52,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 4820574,
+    "Flat": 4820574,
+    "Farm house": 4820574
+   }
+  },
+  "E-11": {
+   "code": 20,
+   "latitude": 33.69814,
+   "longitude": 72.97822,
+   "listings": {
+    "House": 298,
+    "Flat": 294,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3875000,
+    "Flat": 1531435,
+    "Farm house": 2712500
+   }
+  },
+  "E-18": {
+   "code": 21,
+   "latitude": 33.63199,
+   "longitude": 72.85352,
+   "listings": {
+    "House": 14,
+    "Flat": 1,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 950000,
+    "Flat": 950000,
+    "Farm house": 950000
+   }
+  },
+  "E-7": {
+   "code": 22,
+   "latitude": 33.72741,
+   "longitude": 73.04758,
+   "listings": {
+    "House": 39,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 5263158,
+    "Flat": 5263158,
+    "Farm house": 5263158
+   }
+  },
+  "Emaar Canyon Views": {
+   "code": 23,
+   "latitude": 33.51893,
+   "longitude": 73.18469,
+   "listings": {
+    "House": 23,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1293333,
+    "Flat": 1293333,
+    "Farm house": 1293333
+   }
+  },
+  "F-10": {
+   "code": 24,
+   "latitude": 33.69153,
+   "longitude": 73.00543,
+   "listings": {
+    "House": 241,
+    "Flat": 91,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3625000,
+    "Flat": 3802817,
+    "Farm house": 3650000
+   }
+  },
+  "F-11": {
+   "code": 25,
+   "latitude": 33.68353,
+   "longitude": 72.99041,
+   "listings": {
+    "House": 234,
+    "Flat": 251,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 4000000,
+    "Flat": 1973684,
+    "Farm house": 2816901
+   }
+  },
+  "F-15": {
+   "code": 26,
+   "latitude": 33.63938,
+   "longitude": 72.91811,
+   "listings": {
+    "House": 16,
+    "Flat": 3,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2450000,
+    "Flat": 2250000,
+    "Farm house": 2250000
+   }
+  },
+  "F-17": {
+   "code": 27,
+   "latitude": 33.63199,
+   "longitude": 72.8803,
+   "listings": {
+    "House": 91,
+    "Flat": 23,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1812500,
+    "Flat": 933333,
+    "Farm house": 1750000
+   }
+  },
+  "F-6": {
+   "code": 28,
+   "latitude": 33.73091,
+   "longitude": 73.07452,
+   "listings": {
+    "House": 155,
+    "Flat": 1,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 4444444,
+    "Flat": 4469413,
+    "Farm house": 4469413
+   }
+  },
+  "F-7": {
+   "code": 29,
+   "latitude": 33.72041,
+   "longitude": 73.05649,
+   "listings": {
+    "House": 211,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 4750000,
+    "Flat": 4750000,
+    "Farm house": 4750000
+   }
+  },
+  "F-8": {
+   "code": 30,
+   "latitude": 33.71313,
+   "longitude": 73.03838,
+   "listings": {
+    "House": 206,
+    "Flat": 46,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 4475000,
+    "Flat": 4745690,
+    "Farm house": 4500000
+   }
+  },
+  "FECHS": {
+   "code": 31,
+   "latitude": 33.57201,
+   "longitude": 73.1746,
+   "listings": {
+    "House": 96,
+    "Flat": 17,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1750000,
+    "Flat": 1047619,
+    "Farm house": 1642857
+   }
+  },
+  "Faisal Town - F-18": {
+   "code": 32,
+   "latitude": 33.61669,
+   "longitude": 72.859,
+   "listings": {
+    "House": 19,
+    "Flat": 6,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2062500,
+    "Flat": 1282051,
+    "Farm house": 1937500
+   }
+  },
+  "G-10": {
+   "code": 33,
+   "latitude": 33.6761,
+   "longitude": 73.01384,
+   "listings": {
+    "House": 166,
+    "Flat": 29,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3333333,
+    "Flat": 1848837,
+    "Farm house": 3211009
+   }
+  },
+  "G-11": {
+   "code": 34,
+   "latitude": 33.66953,
+   "longitude": 73.00007,
+   "listings": {
+    "House": 272,
+    "Flat": 212,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 3887500,
+    "Flat": 2104054,
+    "Farm house": 3172043
+   }
+  },
+  "G-13": {
+   "code": 35,
+   "latitude": 33.65007,
+   "longitude": 72.96368,
+   "listings": {
+    "House": 517,
+    "Flat": 47,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 3437500,
+    "Flat": 928571,
+    "Farm house": 3375000
+   }
+  },
+  "G-14": {
+   "code": 36,
+   "latitude": 33.64195,
+   "longitude": 72.95286,
+   "listings": {
+    "House": 51,
+    "Flat": 1,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3295455,
+    "Flat": 3295455,
+    "Farm house": 3295455
+   }
+  },
+  "G-15": {
+   "code": 37,
+   "latitude": 33.63149,
+   "longitude": 72.92656,
+   "listings": {
+    "House": 204,
+    "Flat": 130,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2213393,
+    "Flat": 1329966,
+    "Farm house": 1967143
+   }
+  },
+  "G-6": {
+   "code": 38,
+   "latitude": 33.71324,
+   "longitude": 73.08479,
+   "listings": {
+    "House": 47,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3333333,
+    "Flat": 3333333,
+    "Farm house": 3333333
+   }
+  },
+  "G-7": {
+   "code": 39,
+   "latitude": 33.70532,
+   "longitude": 73.06719,
+   "listings": {
+    "House": 10,
+    "Flat": 7,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3063636,
+    "Flat": 2083333,
+    "Farm house": 2613636
+   }
+  },
+  "G-8": {
+   "code": 40,
+   "latitude": 33.69742,
+   "longitude": 73.04956,
+   "listings": {
+    "House": 71,
+    "Flat": 9,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3666667,
+    "Flat": 1603774,
+    "Farm house": 3571429
+   }
+  },
+  "G-9": {
+   "code": 41,
+   "latitude": 33.6865,
+   "longitude": 73.0362,
+   "listings": {
+    "House": 197,
+    "Flat": 4,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3440367,
+    "Flat": 3416667,
+    "Farm house": 3416667
+   }
+  },
+  "GT Road": {
+   "code": 42,
+   "latitude": 33.52395,
+   "longitude": 73.14906,
+   "listings": {
+    "House": 0,
+    "Flat": 17,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1178333,
+    "Flat": 1178333,
+    "Farm house": 1178333
+   }
+  },
+  "Ghauri Town": {
+   "code": 43,
+   "latitude": 33.61855,
+   "longitude": 73.13091,
+   "listings": {
+    "House": 415,
+    "Flat": 12,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1733333,
+    "Flat": 1421154,
+    "Farm house": 1714286
+   }
+  },
+  "Green Avenue": {
+   "code": 44,
+   "latitude": 33.66894,
+   "longitude": 73.15141,
+   "listings": {
+    "House": 32,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2854669,
+    "Flat": 2854669,
+    "Farm house": 2854669
+   }
+  },
+  "Gulberg": {
+   "code": 45,
+   "latitude": 33.59902,
+   "longitude": 73.21197,
+   "listings": {
+    "House": 8,
+    "Flat": 58,
+    "Farm house": 4
+   },
+   "rates": {
+    "House": 1650000,
+    "Flat": 1678491,
+    "Farm house": 1672283
+   }
+  },
+  "Gulberg Greens": {
+   "code": 46,
+   "latitude": 33.60983,
+   "longitude": 73.17013,
+   "listings": {
+    "House": 2,
+    "Flat": 189,
+    "Farm house": 41
+   },
+   "rates": {
+    "House": 1743570,
+    "Flat": 1800000,
+    "Farm house": 450000
+   }
+  },
+  "Gulberg Residencia": {
+   "code": 47,
+   "latitude": 33.60039,
+   "longitude": 73.21545,
+   "listings": {
+    "House": 7,
+    "Flat": 22,
+    "Farm house": 4
+   },
+   "rates": {
+    "House": 1785714,
+    "Flat": 1544009,
+    "Farm house": 1569500
+   }
+  },
+  "H-13": {
+   "code": 48,
+   "latitude": 33.63749,
+   "longitude": 72.97219,
+   "listings": {
+    "House": 132,
+    "Flat": 70,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1800000,
+    "Flat": 1236728,
+    "Farm house": 1521905
+   }
+  },
+  "I-10": {
+   "code": 49,
+   "latitude": 33.64642,
+   "longitude": 73.03599,
+   "listings": {
+    "House": 240,
+    "Flat": 2,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3030376,
+    "Flat": 3005376,
+    "Farm house": 3005376
+   }
+  },
+  "I-11": {
+   "code": 50,
+   "latitude": 33.63302,
+   "longitude": 73.01999,
+   "listings": {
+    "House": 3,
+    "Flat": 15,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1223699,
+    "Flat": 1181818,
+    "Farm house": 1223699
+   }
+  },
+  "I-12": {
+   "code": 51,
+   "latitude": 33.62963,
+   "longitude": 73.00242,
+   "listings": {
+    "House": 5,
+    "Flat": 14,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1640000,
+    "Flat": 920742,
+    "Farm house": 1000000
+   }
+  },
+  "I-13": {
+   "code": 52,
+   "latitude": 33.62121,
+   "longitude": 72.99533,
+   "listings": {
+    "House": 22,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1478571,
+    "Flat": 1478571,
+    "Farm house": 1478571
+   }
+  },
+  "I-14": {
+   "code": 53,
+   "latitude": 33.6099,
+   "longitude": 72.96739,
+   "listings": {
+    "House": 74,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2227183,
+    "Flat": 2227183,
+    "Farm house": 2227183
+   }
+  },
+  "I-16": {
+   "code": 54,
+   "latitude": 33.5985,
+   "longitude": 72.93561,
+   "listings": {
+    "House": 2,
+    "Flat": 13,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 762500,
+    "Flat": 719512,
+    "Farm house": 762500
+   }
+  },
+  "I-8": {
+   "code": 55,
+   "latitude": 33.66764,
+   "longitude": 73.07416,
+   "listings": {
+    "House": 297,
+    "Flat": 24,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 4000000,
+    "Flat": 1491667,
+    "Farm house": 3916667
+   }
+  },
+  "I-9": {
+   "code": 56,
+   "latitude": 33.65307,
+   "longitude": 73.05385,
+   "listings": {
+    "House": 53,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2956989,
+    "Flat": 2956989,
+    "Farm house": 2956989
+   }
+  },
+  "Islamabad - Murree Expressway": {
+   "code": 57,
+   "latitude": 33.78771,
+   "longitude": 73.27297,
+   "listings": {
+    "House": 11,
+    "Flat": 14,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 863636,
+    "Flat": 1177528,
+    "Farm house": 1028037
+   }
+  },
+  "Islamabad Expressway": {
+   "code": 58,
+   "latitude": 33.63217,
+   "longitude": 73.11151,
+   "listings": {
+    "House": 12,
+    "Flat": 29,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 1855000,
+    "Flat": 1666667,
+    "Farm house": 1689471
+   }
+  },
+  "Islamabad Highway": {
+   "code": 59,
+   "latitude": 33.68272,
+   "longitude": 73.07338,
+   "listings": {
+    "House": 13,
+    "Flat": 15,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1333333,
+    "Flat": 1673962,
+    "Farm house": 1670606
+   }
+  },
+  "Jhangi Syedan": {
+   "code": 60,
+   "latitude": 33.62466,
+   "longitude": 72.94363,
+   "listings": {
+    "House": 30,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1112500,
+    "Flat": 1112500,
+    "Farm house": 1112500
+   }
+  },
+  "Karakoram Diplomatic Enclave": {
+   "code": 61,
+   "latitude": 33.72443,
+   "longitude": 73.12033,
+   "listings": {
+    "House": 0,
+    "Flat": 15,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 5612245,
+    "Flat": 5612245,
+    "Farm house": 5612245
+   }
+  },
+  "Kashmir Highway": {
+   "code": 62,
+   "latitude": 33.60028,
+   "longitude": 72.88833,
+   "listings": {
+    "House": 20,
+    "Flat": 7,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 3754422,
+    "Flat": 3716216,
+    "Farm house": 3733333
+   }
+  },
+  "Khanna Pul": {
+   "code": 63,
+   "latitude": 33.62966,
+   "longitude": 73.11227,
+   "listings": {
+    "House": 21,
+    "Flat": 2,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1500000,
+    "Flat": 1500000,
+    "Farm house": 1500000
+   }
+  },
+  "Koral Chowk": {
+   "code": 64,
+   "latitude": 33.60482,
+   "longitude": 73.13029,
+   "listings": {
+    "House": 18,
+    "Flat": 2,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1241667,
+    "Flat": 1241667,
+    "Farm house": 1241667
+   }
+  },
+  "Korang Town": {
+   "code": 65,
+   "latitude": 33.57903,
+   "longitude": 73.13959,
+   "listings": {
+    "House": 73,
+    "Flat": 11,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1800000,
+    "Flat": 853659,
+    "Farm house": 1750000
+   }
+  },
+  "Kuri Road": {
+   "code": 66,
+   "latitude": 33.67817,
+   "longitude": 73.16216,
+   "listings": {
+    "House": 34,
+    "Flat": 0,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 1475000,
+    "Flat": 1450000,
+    "Farm house": 1450000
+   }
+  },
+  "Lehtarar Road": {
+   "code": 67,
+   "latitude": 33.63931,
+   "longitude": 73.14865,
+   "listings": {
+    "House": 41,
+    "Flat": 1,
+    "Farm house": 2
+   },
+   "rates": {
+    "House": 1000000,
+    "Flat": 1000000,
+    "Farm house": 1000000
+   }
+  },
+  "Margalla Town": {
+   "code": 68,
+   "latitude": 33.6705,
+   "longitude": 73.10617,
+   "listings": {
+    "House": 19,
+    "Flat": 0,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 3250000,
+    "Flat": 3175000,
+    "Farm house": 3175000
+   }
+  },
+  "National Police Foundation": {
+   "code": 69,
+   "latitude": 33.70046,
+   "longitude": 72.98123,
+   "listings": {
+    "House": 31,
+    "Flat": 3,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1650000,
+    "Flat": 1625000,
+    "Farm house": 1625000
+   }
+  },
+  "National Police Foundation O-9": {
+   "code": 70,
+   "latitude": 33.57079,
+   "longitude": 73.13251,
+   "listings": {
+    "House": 84,
+    "Flat": 9,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1545000,
+    "Flat": 1111111,
+    "Farm house": 1500000
+   }
+  },
+  "Naval Anchorage": {
+   "code": 71,
+   "latitude": 33.57301,
+   "longitude": 73.19863,
+   "listings": {
+    "House": 57,
+    "Flat": 0,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 1936620,
+    "Flat": 1914738,
+    "Farm house": 1914738
+   }
+  },
+  "Other areas": {
+   "code": 72,
+   "latitude": 33.64756,
+   "longitude": 73.11392,
+   "listings": {
+    "House": 390,
+    "Flat": 87,
+    "Farm house": 25
+   },
+   "rates": {
+    "House": 1400000,
+    "Flat": 1693878,
+    "Farm house": 550000
+   }
+  },
+  "PWD Housing Scheme": {
+   "code": 73,
+   "latitude": 33.57079,
+   "longitude": 73.14526,
+   "listings": {
+    "House": 157,
+    "Flat": 18,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1584507,
+    "Flat": 1111111,
+    "Farm house": 1550000
+   }
+  },
+  "PWD Road": {
+   "code": 74,
+   "latitude": 33.56712,
+   "longitude": 73.1349,
+   "listings": {
+    "House": 11,
+    "Flat": 13,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1700000,
+    "Flat": 851064,
+    "Farm house": 1398925
+   }
+  },
+  "Pakistan Town": {
+   "code": 75,
+   "latitude": 33.5754,
+   "longitude": 73.14332,
+   "listings": {
+    "House": 139,
+    "Flat": 15,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1600000,
+    "Flat": 1111111,
+    "Farm house": 1500000
+   }
+  },
+  "Park Road": {
+   "code": 76,
+   "latitude": 33.66789,
+   "longitude": 73.14933,
+   "listings": {
+    "House": 17,
+    "Flat": 2,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 2133333,
+    "Flat": 2100000,
+    "Farm house": 2100000
+   }
+  },
+  "Pir Sohawa": {
+   "code": 77,
+   "latitude": 33.80698,
+   "longitude": 73.12816,
+   "listings": {
+    "House": 5,
+    "Flat": 12,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 1610063,
+    "Flat": 1690979,
+    "Farm house": 1608603
+   }
+  },
+  "River Garden": {
+   "code": 78,
+   "latitude": 33.5517,
+   "longitude": 73.16603,
+   "listings": {
+    "House": 9,
+    "Flat": 54,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1527778,
+    "Flat": 1579634,
+    "Farm house": 1579268
+   }
+  },
+  "Shah Allah Ditta": {
+   "code": 79,
+   "latitude": 33.71299,
+   "longitude": 72.92128,
+   "listings": {
+    "House": 12,
+    "Flat": 2,
+    "Farm house": 3
+   },
+   "rates": {
+    "House": 1795000,
+    "Flat": 1041667,
+    "Farm house": 1041667
+   }
+  },
+  "Shaheen Town": {
+   "code": 80,
+   "latitude": 33.64175,
+   "longitude": 73.21791,
+   "listings": {
+    "House": 35,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1240000,
+    "Flat": 1240000,
+    "Farm house": 1240000
+   }
+  },
+  "Simly Dam Road": {
+   "code": 81,
+   "latitude": 33.71485,
+   "longitude": 73.23871,
+   "listings": {
+    "House": 12,
+    "Flat": 0,
+    "Farm house": 10
+   },
+   "rates": {
+    "House": 883333,
+    "Flat": 642083,
+    "Farm house": 309375
+   }
+  },
+  "Soan Garden": {
+   "code": 82,
+   "latitude": 33.56443,
+   "longitude": 73.1571,
+   "listings": {
+    "House": 268,
+    "Flat": 38,
+    "Farm house": 1
+   },
+   "rates": {
+    "House": 1650000,
+    "Flat": 912500,
+    "Farm house": 1575000
+   }
+  },
+  "Swan Garden": {
+   "code": 83,
+   "latitude": 33.56478,
+   "longitude": 73.157,
+   "listings": {
+    "House": 16,
+    "Flat": 3,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1886905,
+    "Flat": 1650000,
+    "Farm house": 1650000
+   }
+  },
+  "Taramrri": {
+   "code": 84,
+   "latitude": 33.64192,
+   "longitude": 73.16573,
+   "listings": {
+    "House": 21,
+    "Flat": 1,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1300000,
+    "Flat": 1300000,
+    "Farm house": 1300000
+   }
+  },
+  "Tarlai": {
+   "code": 85,
+   "latitude": 33.64028,
+   "longitude": 73.15392,
+   "listings": {
+    "House": 22,
+    "Flat": 0,
+    "Farm house": 5
+   },
+   "rates": {
+    "House": 1112500,
+    "Flat": 1050000,
+    "Farm house": 312500
+   }
+  },
+  "Tarnol": {
+   "code": 86,
+   "latitude": 33.65007,
+   "longitude": 72.90699,
+   "listings": {
+    "House": 27,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 875000,
+    "Flat": 875000,
+    "Farm house": 875000
+   }
+  },
+  "Thanda Pani": {
+   "code": 87,
+   "latitude": 33.64896,
+   "longitude": 73.21912,
+   "listings": {
+    "House": 20,
+    "Flat": 0,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 920106,
+    "Flat": 920106,
+    "Farm house": 920106
+   }
+  },
+  "Zaraj Housing Scheme": {
+   "code": 88,
+   "latitude": 33.51345,
+   "longitude": 73.15152,
+   "listings": {
+    "House": 35,
+    "Flat": 10,
+    "Farm house": 0
+   },
+   "rates": {
+    "House": 1821429,
+    "Flat": 1531373,
+    "Farm house": 1666667
+   }
+  }
+ },
+ "limits": {
+  "Farm house": {
+   "marla": [
+    4,
+    400
+   ],
+   "bedrooms": [
+    1,
+    11
+   ],
+   "bathrooms": [
+    1,
+    10
+   ],
+   "typical": {
+    "marla": 100.0,
+    "bedrooms": 5.0,
+    "bathrooms": 5.0
+   }
+  },
+  "Flat": {
+   "marla": [
+    1,
+    19
+   ],
+   "bedrooms": [
+    1,
+    4
+   ],
+   "bathrooms": [
+    1,
+    6
+   ],
+   "typical": {
+    "marla": 4.8,
+    "bedrooms": 2.0,
+    "bathrooms": 2.0
+   }
+  },
+  "House": {
+   "marla": [
+    2,
+    90
+   ],
+   "bedrooms": [
+    1,
+    11
+   ],
+   "bathrooms": [
+    1,
+    10
+   ],
+   "typical": {
+    "marla": 9.3,
+    "bedrooms": 5.0,
+    "bathrooms": 5.0
+   }
+  }
+ },
+ "range": {
+  "low": 0.7587,
+  "high": 1.314
+ },
+ "test": {
+  "homes": 2564,
+  "from": "2019-07-03",
+  "to": "2019-07-18",
+  "average_error": 6468901,
+  "baseline_error": 8565616,
+  "median_error_percent": 14.5,
+  "range_coverage": 0.756,
+  "strict_average_error": 7039435,
+  "strict_baseline_error": 9827141
+ },
+ "listings": 11229,
+ "prices_as_of": "2019-07"
+}
