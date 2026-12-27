@@ -1,0 +1,7 @@
+# Puts the API and the app online together. On Render: New > Blueprint, then pick this repository.
+services:
+  - type: web
+    name: bhao
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
