@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.dart_tool/
+.idea/
+*.iml
+.flutter-plugins*
+app/build/
+app/android/
+app/ios/
+app/.metadata
+app/pubspec.lock
+.DS_Store
