@@ -1,0 +1,6 @@
+model,average_error_pkr,median_error_pkr,median_error_percent,r2
+Same price for every home,21668342,10500000,62.5,-0.083
+Local rate per marla (baseline),8565616,2596703,16.5,0.287
+Linear regression,7286774,2643101,17.3,0.807
+Random forest,6666024,2332427,14.5,0.832
+XGBoost (used in the app),6468901,2296282,14.5,0.862
