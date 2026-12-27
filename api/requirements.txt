@@ -1,0 +1,7 @@
+fastapi==0.168.5
+uvicorn[standard]==0.58.0
+numpy>=2.1
+pandas>=2.2
+# The CPU-only build is much smaller, but it is not published for Mac.
+xgboost-cpu==3.5.0; platform_system != "Darwin"
+xgboost==3.5.0; platform_system == "Darwin"
